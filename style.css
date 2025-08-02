@@ -1,0 +1,58 @@
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.id-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+}
+
+.header {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  background-color: #007BFF;
+  padding: 10px;
+  border-radius: 8px 8px 0 0;
+  margin: -20px -20px 20px -20px;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #007BFF;
+}
+
+.info p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background-color: #d1147c;
+  color: rgb(178, 230, 22);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #c01885;
+}
+
+
+
